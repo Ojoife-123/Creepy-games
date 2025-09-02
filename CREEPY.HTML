@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body.dark {
+            color: white;
+            background: black;
+        }
+
+        button {
+            display: block;
+            margin: 5px;
+        }
+
+        .textEntry {
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+   <h1>The Basement</h1> 
+   <p id="story"> I Wanted To Find My Friend And He Was Hiding In The Basement</p>
+   <button onclick="goDark()">Get In The Mood</button>
+   <div class="textEntry">Type Your Name Here , If You Dare  <input type="text" id="Name"></div>
+   <button>
+    Please, Please Don't Click Me
+   </button>
+   <button>
+    Tell Me What Happened!
+   </button>
+   <script>
+    function goDark(){
+        document.body.class = "dark";
+    }
+
+    function typeAndScream() {
+        var personName = document.getElementById ("name").value;
+        alert("I Told You Not To Do That" + personName);
+    }
+   </script>
+</body>
+</html>
